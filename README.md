@@ -55,6 +55,7 @@
 | 2026-11-27 | [Day 48](lessons/2026-11-27.md) | Bringing Up Late-Night Noise with a Flatmate → Agreeing on Quiet Hours and Guest Plans |
 | 2026-11-28 | [Day 49](lessons/2026-11-28.md) | Accepting a Day-Hike Invitation → Checking the Route, Gear, and Backup Plan |
 | 2026-11-29 | [Day 50](lessons/2026-11-29.md) | Feeling a Little Homesick → Finding Small Ways to Feel More at Home |
+| 2026-11-30 | [Day 51](lessons/2026-11-30.md) | Feeling Stuck in a Routine → Trying a Beginner Pottery Class |
 新课程按 `lessons/YYYY-MM-DD.md` 归档，每天一个文件，避免覆盖旧内容。
 
 ## 每期有什么
