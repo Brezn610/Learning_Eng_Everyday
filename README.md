@@ -46,7 +46,6 @@
 | 2026-11-19 | [Day 40](lessons/2026-11-19.md) | Sorting Household Waste → Arranging a Bulky-Waste Pickup |
 | 2026-11-20 | [Day 41](lessons/2026-11-20.md) | Getting a Library Card → Reserving and Renewing a Book |
 | 2026-11-21 | [Day 42](lessons/2026-11-21.md) | Checking In at a Hotel → Requesting a Quieter Room |
-
 | 2026-11-22 | [Day 43](lessons/2026-11-22.md) | Joining a Community Board-Game Night → Learning the Rules and Keeping the Conversation Going |
 | 2026-11-23 | [Day 44](lessons/2026-11-23.md) | Joining a Remote Team Check-in → Catching Up After an Audio Glitch → Clarifying a Blocker and Agreeing on Next Steps |
 | 2026-11-24 | [Day 45](lessons/2026-11-24.md) | Buying a Ticket at the Station → Checking Validity, Transfers, and the Return Journey |
@@ -56,6 +55,8 @@
 | 2026-11-28 | [Day 49](lessons/2026-11-28.md) | Accepting a Day-Hike Invitation → Checking the Route, Gear, and Backup Plan |
 | 2026-11-29 | [Day 50](lessons/2026-11-29.md) | Feeling a Little Homesick → Finding Small Ways to Feel More at Home |
 | 2026-11-30 | [Day 51](lessons/2026-11-30.md) | Feeling Stuck in a Routine → Trying a Beginner Pottery Class |
+| 2026-12-01 | [Day 52](lessons/2026-12-01.md) | Getting a Wedding Invitation → Checking the Dress Code, RSVP, and Gift Plans |
+
 新课程按 `lessons/YYYY-MM-DD.md` 归档，每天一个文件，避免覆盖旧内容。
 
 ## 每期有什么
